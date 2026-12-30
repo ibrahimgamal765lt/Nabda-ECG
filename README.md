@@ -2,7 +2,7 @@
 
 Nabda (نبضة, "heartbeat") reads a 10-second ECG and checks it for 13 findings, such as heart attack signs, atrial fibrillation and bundle branch blocks. It works with a hospital's 12 leads or with a single lead, like a smartwatch, and it can run fully in a web browser, so the recording never leaves the device.
 
-A personal project by Ibrahim Gamal.
+**[Try the live demo](https://ibrahimgamal765lt.github.io/nabda/)** in your browser. A personal project by Ibrahim Gamal.
 
 **For research and teaching only. It is not a medical device and must not be used to diagnose anyone.**
 
