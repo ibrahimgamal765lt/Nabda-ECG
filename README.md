@@ -8,7 +8,19 @@ Nabda (نبضة, "heartbeat") reads a 10-second ECG and checks it for 13 finding
 
 ![The browser demo reading an ECG with atrial fibrillation](docs/demo.png)
 
+## The problem
+
+An ECG is quick and cheap to record, but reading one takes training. That makes three things hard for an AI model, and Nabda tries an answer to each:
+
+| Difficulty | What Nabda does |
+| --- | --- |
+| Labels need experts, so they are expensive | Learns the shape of heartbeats from unlabelled ECGs first |
+| Many models need all 12 leads | Works with any set of leads, even one |
+| A model can get worse at a new hospital | Measures where it fails on ECGs from a second hospital |
+
 ## Main results
+
+AUROC is the chance that a sick patient gets a higher score than a healthy one. 0.5 is guessing and 1.0 is perfect.
 
 - **0.923 mean AUROC** over the five PTB-XL diagnostic groups, on 1,904 patients the network never saw.
 - **Pre-training without labels helps.** It raised AUROC from 0.902 to 0.923, and from 0.770 to 0.834 with only 1% of the labels.
@@ -21,7 +33,7 @@ Nabda (نبضة, "heartbeat") reads a 10-second ECG and checks it for 13 finding
 | --- | --- |
 | Lead-aware transformer | One token per lead per half second, so any set of leads works. 2.3 million parameters. |
 | Self-supervised pre-training | A masked autoencoder hides 75% of the ECG and learns to redraw it, without labels. |
-| Strong baseline | A residual 1D CNN, trained on the same patients. |
+| Strong baseline | A 1D ResNet (a convolutional network), trained on the same patients. |
 | Testing | Unseen patients, a second hospital, confidence intervals by patient, results by age and sex. |
 | Calibration and alert levels | Platt scaling, and conformal thresholds aimed at 90% sensitivity. |
 | Explanations | A map of what raised the score, with a test of whether the map can be trusted. |
