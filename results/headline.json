@@ -1,0 +1,6 @@
+{"title": "How good is it on people it never saw?",
+ "items": [
+  ["0.923", "average AUROC over five heart problem groups, on 1,904 new patients. 0.5 is guessing and 1.0 is perfect. A plain CNN reached 0.930 with 12 leads, but only 0.69 with one lead, where this network reaches 0.83."],
+  ["0.961", "AUROC for atrial fibrillation from lead I alone, the kind of signal a smartwatch records. With all leads it is 0.977."],
+  ["0.910", "AUROC for atrial fibrillation at a second hospital in another country, on 43,655 ECGs. It is lower than at the training hospital."],
+  ["86% and 91%", "of women and men with heart attack signs were caught. A gap like this must close before any real use."]]}

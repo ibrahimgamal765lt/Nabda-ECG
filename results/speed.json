@@ -1,0 +1,16 @@
+{
+ "nabda.onnx": {
+  "MB": 10.2,
+  "super_auroc": 0.9227,
+  "ms_median": 19.2,
+  "ms_p95": 25.6,
+  "threads": 2
+ },
+ "nabda.int8.onnx": {
+  "MB": 2.84,
+  "super_auroc": 0.9228,
+  "ms_median": 9.5,
+  "ms_p95": 11.7,
+  "threads": 2
+ }
+}

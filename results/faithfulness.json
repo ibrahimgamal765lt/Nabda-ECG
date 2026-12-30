@@ -1,0 +1,62 @@
+{
+ "MI": {
+  "highlighted": 0.819,
+  "arithmetic only": 0.166,
+  "random": 0.025
+ },
+ "STTC": {
+  "highlighted": 0.56,
+  "arithmetic only": 0.196,
+  "random": -0.013
+ },
+ "CD": {
+  "highlighted": 0.776,
+  "arithmetic only": 0.173,
+  "random": 0.001
+ },
+ "HYP": {
+  "highlighted": 0.737,
+  "arithmetic only": 0.185,
+  "random": 0.008
+ },
+ "AFIB": {
+  "highlighted": 0.422,
+  "arithmetic only": 0.193,
+  "random": 0.017
+ },
+ "LBBB": {
+  "highlighted": 0.432,
+  "arithmetic only": 0.206,
+  "random": 0.012
+ },
+ "RBBB": {
+  "highlighted": 0.488,
+  "arithmetic only": 0.236,
+  "random": 0.042
+ },
+ "AVB1": {
+  "highlighted": 0.439,
+  "arithmetic only": 0.109,
+  "random": 0.036
+ },
+ "LVH": {
+  "highlighted": 0.95,
+  "arithmetic only": 0.223,
+  "random": 0.038
+ },
+ "PVC": {
+  "highlighted": 2.884,
+  "arithmetic only": 0.415,
+  "random": 0.051
+ },
+ "BRADY": {
+  "highlighted": 1.075,
+  "arithmetic only": 0.337,
+  "random": -0.013
+ },
+ "TACHY": {
+  "highlighted": 0.241,
+  "arithmetic only": 0.149,
+  "random": 0.019
+ }
+}
